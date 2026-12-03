@@ -1,0 +1,185 @@
+1. Storing Unique User IDs
+The system has a list of unique user IDs. It is necessary to quickly check if a user with a given ID is present.
+
+data: values
+order: doesn't matter
+duplicates: not present - unique IDs
+actions: frequent search, addition
+
+dataStructure: set
+
+2. Queue of tasks for processing
+The system must process requests in the order they are received. It is necessary to maintain consistency.
+
+data: values
+order: matters
+duplicates: might be present
+actions:  addition, deletion -process in order they are received FIFO
+
+dataStructure: queue (FIFO)
+
+
+3. Storing Keys and Values
+It is necessary to store application settings, where each parameter has a name (key) and a value.
+
+data: key-values
+order: doesn't matter
+duplicates: ?
+actions:  addition, search
+
+dataStructure: dictionary
+
+
+4. Company Employee Hierarchy
+It is necessary to store employee data in the form of a tree: each employee has subordinates.
+
+data: values
+order: matters  - parent-child relationships
+duplicates: ?
+actions:  addition, deletion
+
+dataStructure: tree
+
+5. Finding Items by Priority
+The system processes tasks, and the priority of a task determines when it will be completed.
+
+data: values
+order: ?
+duplicates: ?
+actions: based on priority
+
+dataStructure: heap
+
+6. Managing User Friends
+It is necessary to store connections between users in a social network,
+where each user can be linked to several others.
+
+data: values
+order: user can be linked to several others
+duplicates: ?
+actions:
+
+dataStructure: graph
+
+7. Ordered List
+It is necessary to store a list of numbers in sorted form to quickly find the minimum and maximum values.
+
+data: values
+order: sorted
+duplicates: ?
+actions: search for min and max
+
+dataStructure: tree
+
+8. Counting Page Visits
+The system must track unique visits to pages on the website and keep a count of the total number of visits.
+
+Hint: The choice of data structure may differ depending on the refinement, whether we count unique OR non-unique overall visits.
+
+data: values / key-values
+order: ?
+duplicates: ?
+actions: count unique values and total number of values
+
+dataStructure: dictionary
+
+9. User action history
+It is necessary to store a list of the latest user actions so that they could undo or redo.
+
+data: values
+order: matters
+duplicates: ?
+actions: add, delete the last one
+
+dataStructure: stack (LIFO)
+
+10. Phone book structure
+It is necessary to store names and phone numbers to quickly find a number by name.
+
+data: key-value
+order: ?
+duplicates: ?
+actions: search by key
+
+dataStructure: dictionary
+
+11. Checking the correctness of a parenthesis sequence
+The user enters a string containing parentheses. It is necessary to determine if the parentheses are placed correctly.
+
+data: values
+order: matters
+duplicates: ?
+actions: add, delete
+
+dataStructure: stack (LIFO)
+
+12. Storing frequently accessed objects
+It is necessary to store a fixed number of elements that change frequently, with quick access to any of them.
+
+data: values / key-values - fixed number of elements
+order: ?
+duplicates: ?
+actions: quick access, add|update|delete frequently
+
+dataStructure: dictionary
+
+13. Unique words in text
+Given a text, it is necessary to store all the unique words and determine their number.
+
+data: unique values
+order: ?
+duplicates: not present
+actions: search, add
+
+dataStructure: set
+
+14. Electronic queue structure
+In a clinic, patients sign up for a queue, and each one must be called in the order in which they are recorded.
+
+data: values
+order: matters
+duplicates: ?
+actions: based on order FIFO
+
+dataStructure: queue (FIFO)
+
+15. To-do list
+It is necessary to maintain a list of tasks that can be added to, deleted, and sorted by due date.
+
+data: values / key-values
+order: ?
+duplicates: ?
+actions: add, delete, sort
+
+dataStructure: tree
+
+16. Word frequency analysis
+It is necessary to determine how many times each word appears in the text.
+
+data:  key-value
+order: doesn't matter
+duplicates: might be present
+actions: search
+
+dataStructure: dictionary
+
+17. Rating system
+You need to store a list of players with their ratings to quickly find the player with the highest rating.
+
+data: key-value
+order: ?
+duplicates: ?
+actions: search max
+
+dataStructure: heap
+
+18. Checking for duplicates in the data stream
+The data is received in a streaming mode,
+and it is necessary to check whether a given element has already been received previously.
+
+data: unique values
+order: ?
+duplicates: not present
+actions: search, add
+
+dataStructure: set
